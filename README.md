@@ -8,6 +8,10 @@ UnRen UI brings Ren’Py archives, scripts and game options together in one wind
 
 > ⚠️ Share UnRen UI using the [release link](https://github.com/cvostorg/UnRenUI/releases) to avoid sending anyone the settings, activity history and game folder paths stored in your copy of the app.
 
+[![Lunar Harbor project tree with archive and script statuses](docs/assets/screenshots/en/project.png)](docs/assets/screenshots/en/project.png)
+
+*The screenshots use a fictional project called Lunar Harbor. Click any image to view it at full size.*
+
 ## What would you like to do?
 
 | Your goal | Where to start |
@@ -28,6 +32,14 @@ A **checkpoint** lets you remove unchanged files created by an operation. A **ba
 4. To get started, select one archive from the list and extract it to a separate folder.
 
 Before changing any game files, back up your project and saves. Only work with trusted projects you have permission to use.
+
+## More screenshots
+
+| Game options | Quick commands |
+| :---: | :---: |
+| [![All seven game options with Hide interface and Transparent dialogue installed](docs/assets/screenshots/en/options.png)](docs/assets/screenshots/en/options.png) | [![Three shortcuts for processing files and applying game options](docs/assets/screenshots/en/quick.png)](docs/assets/screenshots/en/quick.png) |
+| **Activity history** | **Settings** |
+| [![Activity history showing extraction, checkpoint recovery and decompilation](docs/assets/screenshots/en/history.png)](docs/assets/screenshots/en/history.png) | [![Appearance, project and backup settings](docs/assets/screenshots/en/settings.png)](docs/assets/screenshots/en/settings.png) |
 
 ## Keep your work when updating
 
