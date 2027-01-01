@@ -51,11 +51,15 @@ Before changing any game files, back up your project and saves. Only work with t
 | Linux x64 | `UnRenUI-0.7.6-linux-x64.tar.gz` | Extract the archive, open a terminal in the extracted `UnRenUI` folder and run `./UnRenUI`. |
 | macOS · Apple Silicon and Intel | `UnRenUI-0.7.6-macos-universal.zip` | Unzip the archive, move `UnRenUI.app` to Applications and open it in Finder. |
 
-**The Linux and macOS builds are available for community testing.** Try it on a copy of your project first. On Linux and macOS, decompilation requires Python 3 and update checks use curl. The Windows build bundles Python. File Explorer integration is exclusive to Windows.
+> **Linux and macOS · help us test these builds**
+>
+> Both builds have passed automated checks, but we haven’t tested them by hand on users’ computers yet. If you have a Linux PC or a Mac, please try UnRen UI on a copy of your project and [share your experience in GitHub Issues](https://github.com/cvostorg/UnRenUI/issues/new). We’d love to hear what worked and about any problems you ran into. Thank you for helping us test!
+
+On Linux and macOS, decompilation requires Python 3 and update checks use curl. The Windows build bundles Python. File Explorer integration is exclusive to Windows.
 
 **On Mac**, use macOS 11 or later. The app has an ad hoc signature, no Developer ID, and no Apple notarization. macOS may block the first launch. [Apple’s guidance](https://support.apple.com/en-us/102445). Settings, history, backups and custom translations live in `~/Library/Application Support/UnRenUI`.
 
-Found a bug? [Open a GitHub issue](https://github.com/cvostorg/UnRenUI/issues/new) with your app version, operating system, CPU architecture and steps to reproduce it. Remove private information from reports and screenshots before sharing.
+**What to include in your feedback.** Tell us your UnRen UI version, OS version and CPU architecture. If something went wrong, include the steps to reproduce it. Remove private information from reports and screenshots before sharing.
 
 
 ## Keep your work when updating
