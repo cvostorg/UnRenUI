@@ -2,7 +2,7 @@
 
 **English** · [Русский](docs/README.ru.md)
 
-UnRen UI brings Ren’Py archives, scripts and game options together in one window. Extract artwork, turn compiled scripts into readable text, build an RPA archive or customize dialogue and controls. History shows what changed in each project, and checkpoints let you undo extraction and decompilation.
+UnRen UI is a portable Windows app for Ren’Py projects, built with **Rust**. Extract artwork, turn compiled scripts into readable text, build an RPA archive or customize dialogue and controls. History shows what changed in each project, and checkpoints let you undo extraction and decompilation.
 
 [Download for Windows x64](https://github.com/cvostorg/UnRenUI/releases/latest) · [User guide](docs/GUIDE.en.md) · [What’s new](docs/CHANGELOG.md)
 
