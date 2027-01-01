@@ -6,7 +6,7 @@
 
 Looking for the background from a favorite scene? Start with one archive and an empty folder. You can browse the artwork before deciding whether to change anything in the game.
 
-[First steps](#first-steps) · [Archives and scripts](#archives-and-scripts) · [Undo changes](#undo-changes) · [Game options](#game-options) · [Create an archive](#create-an-archive) · [History and reports](#history-and-reports) · [Settings](#settings-and-updates)
+[First steps](#first-steps) · [Python 3](#install-python-3) · [Archives and scripts](#archives-and-scripts) · [Undo changes](#undo-changes) · [Game options](#game-options) · [Create an archive](#create-an-archive) · [History and reports](#history-and-reports) · [Settings](#settings-and-updates)
 
 ## First steps
 
@@ -16,9 +16,9 @@ Looking for the background from a favorite scene? Start with one archive and an 
 
 **Windows x64.** Extract the ZIP and open `UnRenUI`. The Windows build includes Python for decompilation.
 
-**Linux x64 · community build.** Extract the entire `.tar.gz` into a writable folder. Open a terminal in the extracted `UnRenUI` folder and run `./UnRenUI`. The app needs a desktop session with OpenGL. Folder selection uses your desktop portal. Install Python 3 for decompilation, curl for update checks and xdg-utils for opening folders. The launch menu lists executable `.sh` scripts next to `game`. The File Explorer menu and the option to reuse an existing window are Windows-only.
+**Linux x64 · community build.** Extract the entire `.tar.gz` into a writable folder. Open a terminal in the extracted `UnRenUI` folder and run `./UnRenUI`. The app needs a desktop session with OpenGL. Folder selection uses your desktop portal. Update checks use curl and opening folders requires xdg-utils. The launch menu lists executable `.sh` scripts next to `game`. The File Explorer menu and the option to reuse an existing window are Windows-only.
 
-**macOS 11 or later · community build for Apple Silicon and Intel.** Unzip the archive and move `UnRenUI.app` to Applications. The app is ad hoc signed without Developer ID or Apple notarization. macOS may block it. [How macOS checks apps](https://support.apple.com/en-us/102445). Decompilation requires [Python 3](https://www.python.org/downloads/macos/).
+**macOS 11 or later · community build for Apple Silicon and Intel.** Unzip the archive and move `UnRenUI.app` to Applications. The app is ad hoc signed without Developer ID or Apple notarization. macOS may block it. [How macOS checks apps](https://support.apple.com/en-us/102445).
 
 **Mac projects.** Test on a copy of your game. Drop the game’s `.app` into UnRen UI to look for `game` inside `Contents/Resources/autorun` or `Contents/Resources`. Changing a signed bundle can invalidate its signature. Extract archives into a separate folder to leave the original intact.
 
@@ -27,6 +27,29 @@ Looking for the background from a favorite scene? Start with one archive and an 
 The download includes guides and licenses in `UnRen.ui`. The optional `UnRen.lang` folder contains translation examples.
 
 Before making changes to the game, back up your project and saves. Only open trusted files you have permission to use.
+
+### Install Python 3
+
+UnRen UI only needs Python to decompile scripts, including quick commands that decompile them. You can browse, extract and create RPA archives without it. **Windows already includes Python in the UnRen UI download.**
+
+On Linux or macOS, open Terminal and run `python3 --version`. If you see a version such as `Python 3.12.3`, try decompiling a script in UnRen UI. If the command is missing or your Mac asks to install developer tools, follow the steps for your system below.
+
+**Linux.** Install `python3` from your distribution’s package repository. Run only the command for your distribution.
+
+| Distribution | Terminal command |
+| --- | --- |
+| [Ubuntu](https://packages.ubuntu.com/noble/python3) or [Debian](https://packages.debian.org/stable/python3) | `sudo apt update && sudo apt install python3` |
+| [Fedora](https://packages.fedoraproject.org/pkgs/python3.14/python3/) | `sudo dnf install python3` |
+
+For other distributions, look for `python3` in your software center or see the [official Python documentation for Linux](https://docs.python.org/3/using/unix.html).
+
+**macOS · Apple Silicon and Intel**
+
+1. Open [Python for macOS](https://www.python.org/downloads/macos/). Under **Stable Releases**, choose **macOS installer** for a recent Python 3 release.
+2. Open the downloaded `.pkg` file and follow the installer using the default options.
+3. In the new Python folder in Applications, double-click `Install Certificates.command` to [finish setup](https://docs.python.org/3/using/mac.html).
+
+**After installation**, open a new Terminal window and run `python3 --version` again. Once it shows Python 3, reopen UnRen UI. The decompiler is bundled, so you don’t need to install anything with `pip`.
 
 ### What can I drop onto the window?
 
