@@ -1,8 +1,8 @@
 # UnRen UI · Changelog
 
-## 0.7.6 · Windows x64
+## 0.7.6 · Windows, Linux and macOS
 
-**First public release.** UnRen UI is a portable Windows app for working with Ren’Py projects. No installation is required.
+**First public release.** The Windows x64 release is joined by two community test builds for Linux x64 and macOS (Apple Silicon and Intel). Each archive has a separate SHA-256 checksum. See the [installation instructions](../README.md#installation-and-launch) for requirements and platform differences.
 
 ### Projects and files
 
@@ -43,5 +43,5 @@ Apply or remove any of seven options individually. Support varies by game.
 
 - English and Russian are built in. Add a language or override individual translations with INI files.
 - Choose a light, dark or system theme and one of seven accent colors.
-- Add Open in UnRen UI to File Explorer’s context menu. If you move the app, you can update the command’s path in Settings.
+- On Windows, add Open in UnRen UI to File Explorer’s context menu. If you move the app, you can update the command’s path in Settings.
 - Check GitHub for updates manually or opt in to a startup check. When an update is available, the app offers to open the release page.

@@ -10,11 +10,21 @@ Looking for the background from a favorite scene? Start with one archive and an 
 
 ## First steps
 
-1. Download the ZIP from [Releases](https://github.com/cvostorg/UnRenUI/releases). Extract the whole archive to a writable folder outside the game.
+1. Download the archive for your system from [Releases](https://github.com/cvostorg/UnRenUI/releases). Extract the whole archive to a writable folder outside the game.
 2. Launch **UnRenUI**. To switch languages, click the language icon just left of Settings. Each language has a code, such as **[EN] English**. Your choice is saved automatically.
 3. Close the game and drag the game folder or its `game` subfolder into UnRen UI.
 
-You’ll find the guides and licenses in `UnRen.ui` beside the app. The optional `UnRen.lang` folder contains translation examples.
+**Windows x64.** Extract the ZIP and open `UnRenUI`. The Windows build includes Python for decompilation.
+
+**Linux x64 · community build.** Extract the entire `.tar.gz` into a writable folder. Open a terminal in the extracted `UnRenUI` folder and run `./UnRenUI`. The app needs a desktop session with OpenGL. Folder selection uses your desktop portal. Install Python 3 for decompilation, curl for update checks and xdg-utils for opening folders. The launch menu lists executable `.sh` scripts next to `game`. The File Explorer menu and the option to reuse an existing window are Windows-only.
+
+**macOS 11 or later · community build for Apple Silicon and Intel.** Unzip the archive and move `UnRenUI.app` to Applications. The app is ad hoc signed without Developer ID or Apple notarization. macOS may block it. [How macOS checks apps](https://support.apple.com/en-us/102445). Decompilation requires [Python 3](https://www.python.org/downloads/macos/).
+
+**Mac projects.** Test on a copy of your game. Drop the game’s `.app` into UnRen UI to look for `game` inside `Contents/Resources/autorun` or `Contents/Resources`. Changing a signed bundle can invalidate its signature. Extract archives into a separate folder to leave the original intact.
+
+**Mac data.** Settings, history, backups and custom translations use `UnRen.ui`, `UnRen.backups` and `UnRen.lang` under `~/Library/Application Support/UnRenUI`. Open the language folder from the language menu to add a translation. Guides, licenses and example translations stay in the extracted folder.
+
+The download includes guides and licenses in `UnRen.ui`. The optional `UnRen.lang` folder contains translation examples.
 
 Before making changes to the game, back up your project and saves. Only open trusted files you have permission to use.
 
@@ -26,7 +36,7 @@ Before making changes to the game, back up your project and saves. Only open tru
 | The `game` folder itself | The scan starts in the folder you selected. |
 | One or more RPA, RPYC or RPYMC files | You see only the files you dropped. You can work with them without the rest of the game. |
 
-You can also press **Ctrl + O** for a folder or **Ctrl + Shift + O** for files. If UnRen UI can’t find `game`, open the game folder in File Explorer and drag `game` itself onto the window. Creating an archive and applying game options require a project folder.
+You can also press **Ctrl + O** for a folder or **Ctrl + Shift + O** for files. If UnRen UI can’t find `game`, open the game folder in your file manager and drag `game` itself onto the window. Creating an archive and applying game options require a project folder.
 
 ## Archives and scripts
 
@@ -36,7 +46,7 @@ You can also press **Ctrl + O** for a folder or **Ctrl + Shift + O** for files. 
 2. Click the **arrow beside Extract** and choose **Extract to a separate folder**.
 3. Pick an existing empty folder, perhaps on your desktop. Choose a location outside `game` and `UnRen.backups`. The destination cannot contain the original `game` folder either.
 4. Check the destination and the list of archives. You can still change your selection or cancel. Click **Extract** in the dialog to begin.
-5. Open the destination in File Explorer. The files keep their original names and subfolders. You can find the destination again in History.
+5. Open the destination in your file manager. The files keep their original names and subfolders. You can find the destination again in History.
 
 When you choose several archives, they share the same destination. If two contain the same path, the first file written stays in place. To compare versions, extract each archive to a different folder.
 
@@ -72,7 +82,7 @@ Press **Ctrl + F** to narrow the results by name, path or status. Matching branc
 
 Click the list icon in a file’s row. **Overview** shows the last action, the current file tree, and totals for folders and files. Use **Present** and **Missing** to check which files are on disk. Filters do not change what a rollback covers. Open **Activity** to see earlier actions and whether a backup was made.
 
-Press **F5** after changing files in File Explorer.
+Press **F5** after changing files in your file manager.
 
 ## Undo changes
 
@@ -83,7 +93,7 @@ Choose the action that matches what you want to recover.
 | The game behaves differently after extraction or decompilation | Click the return arrow in that file’s row and confirm **Revert to checkpoint**. |
 | You lost or replaced the original archive or script | If you made a copy, open **Backups** and restore it. |
 | The game stopped starting after you applied an option | Close the game. In **Game options**, select the installed option and click **Delete** twice. |
-| You extracted files to a separate folder | Review that folder in File Explorer and remove unwanted files yourself. |
+| You extracted files to a separate folder | Review that folder in your file manager and remove unwanted files yourself. |
 
 ### What a checkpoint protects
 
@@ -112,7 +122,7 @@ Open **All backups** from the project’s backup dialog or from Settings. A fold
 
 - Open the project before restoring an original. Deleting a backup using the trash button leaves the working file in place.
 - To free space, choose the empty-folder cleanup action and click again to confirm. UnRen UI rechecks the contents and skips folders with active checkpoints, backups, unexpected files or edited notes.
-- If a folder needs attention, hover over its row and open it in File Explorer. Clearing backup folders does not erase your history.
+- If a folder needs attention, hover over its row and open it in your file manager. Clearing backup folders does not erase your history.
 
 ## Game options
 
@@ -216,10 +226,10 @@ A large history can slow down startup. If the app cannot save the history file, 
 
 ## Settings and updates
 
-Click the sliders icon. Follow the Windows theme or choose Light or Dark, pick an accent, or restore the 880 × 660 window size. On a narrow screen, **Tips** takes you to the explanations below the settings.
+Click the sliders icon. Follow the system theme or choose Light or Dark, pick an accent, or restore the 880 × 660 window size. On a narrow screen, **Tips** takes you to the explanations below the settings.
 
 - **Keep the current tab** keeps your current view. Turn it off to return to each project’s last tab.
-- **Open projects in this window** adds a folder or file to the open window. If it’s busy, the app waits for the task or dialog to finish. Turn it off for separate windows.
+- **Open projects in this window** (Windows only) adds a folder or file to the open window. If it’s busy, the app waits for the task or dialog to finish. Turn it off for separate windows.
 - **Windows context menu** is off by default. Enable it to open folders, archives and scripts with a right-click. On Windows 11, check Show more options. If the icon is missing, click the small logo next to Disable. After moving UnRen UI, choose **Update path**. Disable integration before removing the app.
 - **Open history after each action** helps you review the results. Errors open History even when this is off.
 
@@ -230,11 +240,11 @@ Click the sliders icon. Follow the Windows theme or choose Light or Dark, pick a
 | `UnRen.ui/UnRen.ini` | Preferences, window placement and the last update check. If you enable the last-folder option, this also stores the folder path. |
 | `UnRen.ui/UnRen.history.json` | Activity, project paths and the launch choice for each game. |
 | `UnRen.backups` | Backups and checkpoints. |
-| `UnRen.lang` | Optional custom translations. The `docs` subfolder contains the examples supplied in the ZIP. |
+| `UnRen.lang` | Optional custom translations. The `docs` subfolder contains the examples supplied in the download. |
 
-On first launch, UnRen UI moves legacy settings, history and the multilingual translation file from beside the app into `UnRen.ui`. If the destination file already exists, it takes precedence and both files are kept. The backups folder stays where it was.
+On Windows and Linux, UnRen UI moves legacy settings, history and the multilingual translation file from beside the app into `UnRen.ui`. If the destination file already exists, it takes precedence and both files are kept. The backups folder stays where it was.
 
-If you want to send the app itself, share the original ZIP from [Releases](https://github.com/cvostorg/UnRenUI/releases) so your settings, activity history and backups stay private.
+If you want to send the app itself, share the original archive from [Releases](https://github.com/cvostorg/UnRenUI/releases) so your settings, activity history and backups stay private.
 
 To reset preferences, close the app and rename `UnRen.ui/UnRen.ini`. A new file appears on the next launch. File Explorer integration is stored separately in Windows.
 
@@ -242,7 +252,7 @@ To reset preferences, close the app and rename `UnRen.ui/UnRen.ini`. A new file 
 
 English and Russian are built in. `UnRen.lang` is optional and the app runs without it. To use a single multilingual file without this folder, place `lang-universal.ini` in `UnRen.ui`. No other translation files load from `UnRen.ui`. For individual translations, use `UnRen.lang`. The app reads the multilingual file in `UnRen.ui` first, then its counterpart in `UnRen.lang`, then individual files in alphabetical order. The last valid translation for a key wins.
 
-Click the language icon, then the plus sign at the bottom. You can open the language folder and export a template there. Try copying `es.ini` from `UnRen.lang/docs` into `UnRen.lang` and click **Reload**. The examples inside `docs` stay inactive. To change just one label, translate that key alone. See `UnRen.lang/docs/README.md` in the ZIP for details.
+Click the language icon, then the plus sign at the bottom. You can open the language folder and export a template there. Try copying `es.ini` from `UnRen.lang/docs` into `UnRen.lang` and click **Reload**. The examples inside `docs` stay inactive. To change just one label, translate that key alone. See `UnRen.lang/docs/README.md` in the download for details.
 
 ### How do I update?
 
@@ -250,10 +260,12 @@ Click the version number to the right of **History** to open **About**. Click **
 
 When a new version is available, a dialog shows both version numbers. Click **View release** to open GitHub. If you close the notice, the link stays at the bottom of the main window. Startup checks won’t repeat a dismissed notice for that release.
 
-Download the new ZIP and close UnRen UI. Extract the release to the same folder, keeping your data. The updated guides are in `UnRen.ui`.
+Download the new archive and close UnRen UI. On macOS, replace the app in Applications. On Windows and Linux, extract the release to the same folder, keeping your data. The updated guides are in `UnRen.ui`.
 
 Startup checks are off by default. When enabled, they reuse a successful result for up to six hours. If there’s no public release yet, the app remembers that for ten minutes. Manual checks are usually available after one minute. If you close the app during a check, the next startup check waits for the rest of that minute. If GitHub asks you to wait, a countdown shows how long. You can also open the list of releases.
 
 The app checks GitHub without signing in. GitHub sees the app name, version and normal connection details such as your IP address. Your files, settings and project history stay on your computer. Clicking a link opens it in your browser.
+
+Found a bug? [Open a GitHub issue](https://github.com/cvostorg/UnRenUI/issues/new) with the app version, OS, CPU architecture, steps to reproduce and expected result. Remove personal details from logs and screenshots before sharing.
 
 [Back to UnRen UI](../README.md) · [Terms of use](LICENSE)

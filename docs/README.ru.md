@@ -1,12 +1,12 @@
 # <img src="assets/unren-ui.png" width="44" height="44" alt="" align="absmiddle"> UnRen UI
 
-[![Без установки](assets/badges/portable.svg)](https://github.com/cvostorg/UnRenUI/releases/latest) [![v0.7.6](assets/badges/version.svg)](https://github.com/cvostorg/UnRenUI/releases/latest) [![Ren'Py](assets/badges/renpy.svg)](https://github.com/cvostorg/UnRenUI/releases/latest) [![Rust](assets/badges/rust.svg)](https://github.com/cvostorg/UnRenUI/releases/latest) [![Windows x64](assets/badges/windows.svg)](https://github.com/cvostorg/UnRenUI/releases/latest)
+[![Без установки](assets/badges/portable.svg)](https://github.com/cvostorg/UnRenUI/releases/latest) [![v0.7.6](assets/badges/version.svg)](https://github.com/cvostorg/UnRenUI/releases/latest) [![Ren'Py](assets/badges/renpy.svg)](https://github.com/cvostorg/UnRenUI/releases/latest) [![Rust](assets/badges/rust.svg)](https://github.com/cvostorg/UnRenUI/releases/latest) [![Windows x64](assets/badges/windows.svg)](https://github.com/cvostorg/UnRenUI/releases/latest) [![Linux x64](assets/badges/linux.svg)](https://github.com/cvostorg/UnRenUI/releases/latest) [![macOS](assets/badges/macos.svg)](https://github.com/cvostorg/UnRenUI/releases/latest)
 
 [English](../README.md) · **Русский**
 
-UnRen UI — портативное приложение для Windows, написанное на **Rust**. В нём можно распаковывать и создавать архивы RPA, восстанавливать текст сценария из скомпилированных скриптов Ren’Py, настраивать управление и менять оформление диалогов. Для каждого проекта программа ведёт историю действий и создаёт контрольные точки, чтобы при необходимости вы могли отменить распаковку или декомпиляцию.
+UnRen UI — портативное приложение на **Rust** для работы с проектами Ren’Py. В нём можно распаковывать и создавать архивы RPA, восстанавливать текст сценария из скомпилированных скриптов, настраивать управление и менять оформление диалогов. Для каждого проекта программа ведёт историю действий и создаёт контрольные точки, чтобы при необходимости вы могли отменить распаковку или декомпиляцию.
 
-[Скачать для Windows x64](https://github.com/cvostorg/UnRenUI/releases/latest) · [Руководство](GUIDE.ru.md) · [Что нового](CHANGELOG.ru.md)
+[Скачать программу](https://github.com/cvostorg/UnRenUI/releases/latest) · [Руководство](GUIDE.ru.md) · [Что нового](CHANGELOG.ru.md)
 
 > ⚠️ Если хотите поделиться UnRen UI, отправьте [ссылку на страницу выпусков](https://github.com/cvostorg/UnRenUI/releases), ведь в вашей папке с программой могут храниться личные настройки, история действий и пути к играм.
 
@@ -28,8 +28,8 @@ UnRen UI — портативное приложение для Windows, нап�
 
 ## С чего начать
 
-1. На [странице выпуска](https://github.com/cvostorg/UnRenUI/releases/latest) найдите раздел **Assets** и скачайте **UnRenUI-0.7.6-x64.zip**.
-2. Распакуйте архив целиком в удобную папку за пределами игры и запустите **UnRenUI**. Установка не нужна.
+1. На [странице выпуска](https://github.com/cvostorg/UnRenUI/releases/latest) найдите раздел **Assets** и скачайте [архив для своей системы](#установка-и-запуск).
+2. Распакуйте архив целиком в отдельную папку за пределами игры и запустите **UnRenUI**.
 3. Для перехода на русский нажмите значок языка слева от настроек и выберите **Русский**.
 4. Закройте игру и перетащите в окно UnRen UI папку игры или её подпапку `game`.
 5. Для ознакомления выберите один архив из списка и распакуйте его в отдельную папку.
@@ -44,13 +44,48 @@ UnRen UI — портативное приложение для Windows, нап�
 | **История действий** | **Настройки** |
 | [![История распаковки, возврата к контрольной точке и декомпиляции](assets/screenshots/ru/history.png)](assets/screenshots/ru/history.png) | [![Настройки оформления, работы с проектами и резервных копий](assets/screenshots/ru/settings.png)](assets/screenshots/ru/settings.png) |
 
+## Установка и запуск
+
+| Система | Архив в разделе Assets | Первый запуск |
+| --- | --- | --- |
+| Windows x64 | `UnRenUI-0.7.6-x64.zip` | Распакуйте ZIP и запустите **UnRenUI**. Установка не требуется. |
+| Linux x64 | `UnRenUI-0.7.6-linux-x64.tar.gz` | Распакуйте архив, откройте терминал в папке `UnRenUI` и выполните `./UnRenUI`. |
+| macOS · Apple Silicon и Intel | `UnRenUI-0.7.6-macos-universal.zip` | Распакуйте ZIP, перенесите `UnRenUI.app` в «Программы» и откройте его в Finder. |
+
+**Сборки для Linux и macOS доступны для тестирования.** Для начала выберите копию проекта. В Linux и macOS для декомпиляции нужен Python 3, для проверки обновлений — curl. В Windows Python уже входит в поставку. Интеграция с Проводником доступна только в Windows.
+
+**На Mac** используйте macOS 11 или новее. Приложение подписано локально без сертификата Developer ID и не прошло нотариальную проверку Apple. macOS может заблокировать первый запуск. [Рекомендации Apple](https://support.apple.com/ru-ru/102445). Настройки, история, бэкапы и переводы хранятся в `~/Library/Application Support/UnRenUI`.
+
+Нашли ошибку? [Откройте обращение в GitHub Issues](https://github.com/cvostorg/UnRenUI/issues/new). Укажите версию программы, систему, архитектуру и шаги, которые привели к ошибке. Перед отправкой уберите личные данные из отчётов и со снимков экрана.
+
+
 ## Как обновиться и сохранить свою работу
 
-Закройте UnRen UI и распакуйте новую версию в ту же папку. Сохраните папку `UnRen.ui` с настройками и историей, а также свои переводы и бэкапы. Если вы обновляетесь с предыдущей версии, программа сама перенесёт прежние настройки, историю и общий файл переводов при первом запуске.
+Закройте UnRen UI. В Windows и Linux распакуйте новую версию в прежнюю папку. В macOS замените приложение в «Программах». Сохраните папку `UnRen.ui` с настройками и историей, а также свои переводы и бэкапы. Если вы обновляетесь с предыдущей версии, программа сама перенесёт прежние настройки, историю и общий файл переводов при первом запуске.
 
 Папка `UnRen.lang` необязательна. Если вы пользуетесь только встроенными русским и английским языками, её можно удалить.
 
 ## Как проверить скачанный архив (необязательно)
+
+Скачайте архив и одноимённый файл с окончанием `.sha256` из одного выпуска. Проверка покажет, совпадает ли архив с опубликованным файлом. Она не подтверждает личность издателя.
+
+### Linux
+
+В папке с обоими файлами выполните команду ниже. При успешной проверке вы увидите `OK` или его перевод. Если суммы не совпали, не запускайте программу.
+
+```sh
+sha256sum -c UnRenUI-0.7.6-linux-x64.tar.gz.sha256
+```
+
+### macOS
+
+Откройте Терминал в папке с архивом и файлом контрольной суммы. При совпадении появится `OK`.
+
+```sh
+shasum -a 256 -c UnRenUI-0.7.6-macos-universal.zip.sha256
+```
+
+### Windows
 
 Чтобы убедиться, что архив скачался без изменений, воспользуйтесь [7-Zip](https://www.7-zip.org/). Он сам сверит контрольную сумму архива с той, что указана на странице выпуска.
 
