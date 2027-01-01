@@ -1,5 +1,7 @@
 # <img src="assets/unren-ui.png" width="44" height="44" alt="" align="absmiddle"> UnRen UI
 
+![Rust](assets/badges/rust.svg) ![Windows x64](assets/badges/windows.svg) [![v0.7.6](assets/badges/version.svg)](https://github.com/cvostorg/UnRenUI/releases/latest) ![Без установки](assets/badges/portable.svg)
+
 [English](../README.md) · **Русский**
 
 UnRen UI — портативное приложение для Windows, написанное на **Rust**. В нём можно распаковывать и создавать архивы RPA, восстанавливать текст сценария из скомпилированных скриптов Ren’Py, настраивать управление и менять оформление диалогов. Для каждого проекта программа ведёт историю действий и создаёт контрольные точки, чтобы при необходимости вы могли отменить распаковку или декомпиляцию.

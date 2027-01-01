@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="26" viewBox="0 0 126 26" role="img" aria-label="Windows x64">
+  <rect x=".5" y=".5" width="125" height="25" rx="6" fill="#19212b" stroke="#35414f"/>
+  <g transform="translate(6 3)" fill="#60bcff">
+    <path d="M2 2h7.3v7.3H2zm8.7 0H18v7.3h-7.3zM2 10.7h7.3V18H2zm8.7 0H18V18h-7.3z"/>
+  </g>
+  <text x="74" y="17.5" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" fill="#f5f8fc">Windows x64</text>
+</svg>
