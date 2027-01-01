@@ -1,6 +1,6 @@
 # <img src="assets/unren-ui.png" width="44" height="44" alt="" align="absmiddle"> UnRen UI
 
-![Rust](assets/badges/rust.svg) ![Windows x64](assets/badges/windows.svg) [![v0.7.6](assets/badges/version.svg)](https://github.com/cvostorg/UnRenUI/releases/latest) ![Без установки](assets/badges/portable.svg)
+[![Без установки](assets/badges/portable.svg)](https://github.com/cvostorg/UnRenUI/releases/latest) [![v0.7.6](assets/badges/version.svg)](https://github.com/cvostorg/UnRenUI/releases/latest) [![Ren'Py](assets/badges/renpy.svg)](https://github.com/cvostorg/UnRenUI/releases/latest) [![Rust](assets/badges/rust.svg)](https://github.com/cvostorg/UnRenUI/releases/latest) [![Windows x64](assets/badges/windows.svg)](https://github.com/cvostorg/UnRenUI/releases/latest)
 
 [English](../README.md) · **Русский**
 
